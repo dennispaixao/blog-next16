@@ -1,7 +1,9 @@
+import Header from "components/Header";
+
 export default function HomePage() {
   return (
     <main>
-      <h1>OLá de dentro de page tsx</h1>
+      <Header />
     </main>
   );
 }
